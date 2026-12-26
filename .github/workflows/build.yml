@@ -1,5 +1,5 @@
 name: Build Android app
-on:
+"on":
   workflow_dispatch:
   push:
     branches: [main]
