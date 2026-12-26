@@ -1,0 +1,8 @@
+<resources>
+    <color name="wine_green">#0E4F55</color>
+    <color name="wine_green_dark">#08363B</color>
+    <color name="gold">#A87A2A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="offline_bg">#F4F1EA</color>
+    <color name="offline_text">#08363B</color>
+</resources>

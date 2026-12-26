@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Mauzo360</string>
+    <string name="offline_title">No internet connection</string>
+    <string name="offline_body">Mauzo360 needs an internet connection the first time it loads each day. Check your connection and try again.</string>
+    <string name="retry">Retry</string>
+</resources>

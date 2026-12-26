@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Main app theme, used once the WebView content is showing -->
+    <style name="Theme.Mauzo360" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wine_green</item>
+        <item name="colorPrimaryDark">@color/wine_green_dark</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="android:statusBarColor">@color/wine_green_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <!-- Splash-only theme: shown instantly at cold start, before any view inflates -->
+    <style name="Theme.Mauzo360.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/wine_green_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Mauzo360</item>
+    </style>
+</resources>
