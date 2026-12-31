@@ -32,7 +32,7 @@ import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
 class MainActivity : AppCompatActivity() {
 
     companion object {
-        private const val HOME_URL = "https://www.flxmauzo360.co.tz/"
+        private const val HOME_URL = "https://www.flxmauzo360.co.tz/pos"
         private const val HOME_HOST = "flxmauzo360.co.tz"
     }
 
